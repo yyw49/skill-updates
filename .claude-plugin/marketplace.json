@@ -1,0 +1,13 @@
+{
+  "name": "my-skill-updates",
+  "description": "Skills I follow from other repos",
+  "owner": { "name": "Ye" },
+  "plugins": [
+    {
+      "name": "jane-street-skills",
+      "description": "Agent skills from Jane Street",
+      "source": { "source": "github", "repo": "janestreet/agent_skills" },
+      "skills": ["./"]
+    }
+  ]
+}
